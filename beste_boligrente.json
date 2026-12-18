@@ -1,8 +1,8 @@
 {
   "effektiv": 0.0528,
   "nominell": 0.051,
-  "hentet": "17.12.2026",
-  "hentet_iso": "2026-12-17T12:46:07+01:00",
+  "hentet": "18.12.2026",
+  "hentet_iso": "2026-12-18T12:27:19+01:00",
   "gyldig_fra": "09.10.2026",
   "styringsrente": 0.045,
   "styringsrente_endret": "2026-09-25",
@@ -99,6 +99,14 @@
           "gyldig_fra": "2026-10-08"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -113,6 +121,14 @@
           "alder_til": 90,
           "maks_belaning": 60,
           "gyldig_fra": "2026-10-19"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
+          "gyldig_fra": "2026-12-15"
         },
         {
           "e": 0.0538,
@@ -177,22 +193,6 @@
           "alder_til": 90,
           "maks_belaning": 75,
           "gyldig_fra": "2026-10-19"
-        },
-        {
-          "e": 0.0559,
-          "n": 0.0545,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 85,
-          "gyldig_fra": "2026-12-12"
-        },
-        {
-          "e": 0.056,
-          "n": 0.0546,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 65,
-          "gyldig_fra": "2026-12-01"
         }
       ],
       "1500000|0.50": [
@@ -261,6 +261,14 @@
           "gyldig_fra": "2026-10-08"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -275,6 +283,14 @@
           "alder_til": 90,
           "maks_belaning": 60,
           "gyldig_fra": "2026-10-19"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
+          "gyldig_fra": "2026-12-15"
         },
         {
           "e": 0.0538,
@@ -339,22 +355,6 @@
           "alder_til": 90,
           "maks_belaning": 75,
           "gyldig_fra": "2026-10-19"
-        },
-        {
-          "e": 0.0559,
-          "n": 0.0545,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 85,
-          "gyldig_fra": "2026-12-12"
-        },
-        {
-          "e": 0.056,
-          "n": 0.0546,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 65,
-          "gyldig_fra": "2026-12-01"
         }
       ],
       "1500000|0.55": [
@@ -407,6 +407,14 @@
           "gyldig_fra": "2026-10-08"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -421,6 +429,14 @@
           "alder_til": 90,
           "maks_belaning": 60,
           "gyldig_fra": "2026-10-19"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
+          "gyldig_fra": "2026-12-15"
         },
         {
           "e": 0.0538,
@@ -501,22 +517,6 @@
           "alder_til": 100,
           "maks_belaning": 90,
           "gyldig_fra": "2026-12-12"
-        },
-        {
-          "e": 0.0564,
-          "n": 0.055,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 70,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0565,
-          "n": 0.0551,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 75,
-          "gyldig_fra": "2026-12-07"
         }
       ],
       "1500000|0.60": [
@@ -553,6 +553,14 @@
           "gyldig_fra": "2026-10-08"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -567,6 +575,14 @@
           "alder_til": 90,
           "maks_belaning": 60,
           "gyldig_fra": "2026-10-19"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
+          "gyldig_fra": "2026-12-15"
         },
         {
           "e": 0.0538,
@@ -663,22 +679,6 @@
           "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0571,
-          "n": 0.0557,
-          "alder_fra": 18,
-          "alder_til": 80,
-          "maks_belaning": 75,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0572,
-          "n": 0.0558,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 80,
-          "gyldig_fra": "2026-12-01"
         }
       ],
       "1500000|0.65": [
@@ -689,6 +689,22 @@
           "alder_til": 33,
           "maks_belaning": 90,
           "gyldig_fra": "2026-10-08"
+        },
+        {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
+          "gyldig_fra": "2026-12-15"
         },
         {
           "e": 0.0538,
@@ -825,22 +841,6 @@
           "alder_til": 100,
           "maks_belaning": 90,
           "gyldig_fra": "2026-09-30"
-        },
-        {
-          "e": 0.0611,
-          "n": 0.0585,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 90,
-          "gyldig_fra": "2026-10-08"
-        },
-        {
-          "e": 0.0614,
-          "n": 0.059,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 75,
-          "gyldig_fra": "2026-09-30"
         }
       ],
       "1500000|0.70": [
@@ -851,6 +851,14 @@
           "alder_til": 33,
           "maks_belaning": 90,
           "gyldig_fra": "2026-10-08"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
+          "gyldig_fra": "2026-12-15"
         },
         {
           "e": 0.0538,
@@ -995,14 +1003,6 @@
           "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-09-30"
-        },
-        {
-          "e": 0.0617,
-          "n": 0.059,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 90,
-          "gyldig_fra": "2026-09-29"
         }
       ],
       "1500000|0.75": [
@@ -1589,12 +1589,12 @@
           "gyldig_fra": "2025-06-23"
         },
         {
-          "e": 0.0986,
+          "e": 0.0987,
           "n": 0.089,
           "alder_fra": 18,
           "alder_til": 80,
           "maks_belaning": 90,
-          "gyldig_fra": "2026-05-26"
+          "gyldig_fra": "2026-12-17"
         }
       ],
       "3000000|0.40": [
@@ -1695,6 +1695,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -1731,6 +1739,14 @@
           "n": 0.0525,
           "alder_fra": 18,
           "alder_til": 100,
+          "maks_belaning": 70,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-12-15"
         },
@@ -1741,22 +1757,6 @@
           "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-09-28"
-        },
-        {
-          "e": 0.0543,
-          "n": 0.053,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 50,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0545,
-          "n": 0.0532,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 75,
-          "gyldig_fra": "2026-12-15"
         }
       ],
       "3000000|0.50": [
@@ -1857,6 +1857,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -1893,6 +1901,14 @@
           "n": 0.0525,
           "alder_fra": 18,
           "alder_til": 100,
+          "maks_belaning": 70,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-12-15"
         },
@@ -1903,22 +1919,6 @@
           "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-09-28"
-        },
-        {
-          "e": 0.0543,
-          "n": 0.053,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 50,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0545,
-          "n": 0.0532,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 75,
-          "gyldig_fra": "2026-12-15"
         }
       ],
       "3000000|0.55": [
@@ -1995,6 +1995,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -2024,6 +2032,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -2065,22 +2081,6 @@
           "alder_til": 100,
           "maks_belaning": 60,
           "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0554,
-          "n": 0.054,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 80,
-          "gyldig_fra": "2026-12-12"
-        },
-        {
-          "e": 0.0556,
-          "n": 0.0542,
-          "alder_fra": 18,
-          "alder_til": 90,
-          "maks_belaning": 75,
-          "gyldig_fra": "2026-10-19"
         }
       ],
       "3000000|0.60": [
@@ -2133,6 +2133,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -2162,6 +2170,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -2227,22 +2243,6 @@
           "alder_til": 100,
           "maks_belaning": 85,
           "gyldig_fra": "2026-12-12"
-        },
-        {
-          "e": 0.056,
-          "n": 0.0546,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 65,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0564,
-          "n": 0.055,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 90,
-          "gyldig_fra": "2026-12-12"
         }
       ],
       "3000000|0.65": [
@@ -2253,6 +2253,14 @@
           "alder_til": 33,
           "maks_belaning": 90,
           "gyldig_fra": "2026-10-08"
+        },
+        {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
         },
         {
           "e": 0.0533,
@@ -2276,6 +2284,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -2389,22 +2405,6 @@
           "alder_til": 80,
           "maks_belaning": 75,
           "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0572,
-          "n": 0.0558,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 80,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0572,
-          "n": 0.0558,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 85,
-          "gyldig_fra": "2026-12-01"
         }
       ],
       "3000000|0.70": [
@@ -2430,6 +2430,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -2559,14 +2567,6 @@
           "alder_til": 100,
           "maks_belaning": 90,
           "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0577,
-          "n": 0.0562,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 85,
-          "gyldig_fra": "2026-12-15"
         }
       ],
       "3000000|0.75": [
@@ -3153,12 +3153,12 @@
           "gyldig_fra": "2025-06-23"
         },
         {
-          "e": 0.0983,
+          "e": 0.0984,
           "n": 0.089,
           "alder_fra": 18,
           "alder_til": 80,
           "maks_belaning": 90,
-          "gyldig_fra": "2026-05-26"
+          "gyldig_fra": "2026-12-17"
         }
       ],
       "5000000|0.40": [
@@ -3259,6 +3259,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -3295,6 +3303,14 @@
           "n": 0.0525,
           "alder_fra": 18,
           "alder_til": 100,
+          "maks_belaning": 70,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-12-15"
         },
@@ -3305,22 +3321,6 @@
           "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-09-28"
-        },
-        {
-          "e": 0.0543,
-          "n": 0.053,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 50,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0545,
-          "n": 0.0532,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 75,
-          "gyldig_fra": "2026-12-15"
         }
       ],
       "5000000|0.50": [
@@ -3421,6 +3421,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -3457,6 +3465,14 @@
           "n": 0.0525,
           "alder_fra": 18,
           "alder_til": 100,
+          "maks_belaning": 70,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-12-15"
         },
@@ -3467,22 +3483,6 @@
           "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-09-28"
-        },
-        {
-          "e": 0.0543,
-          "n": 0.053,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 50,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0545,
-          "n": 0.0532,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 75,
-          "gyldig_fra": "2026-12-15"
         }
       ],
       "5000000|0.55": [
@@ -3559,6 +3559,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -3588,6 +3596,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -3629,22 +3645,6 @@
           "alder_til": 100,
           "maks_belaning": 60,
           "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0554,
-          "n": 0.054,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 80,
-          "gyldig_fra": "2026-12-12"
-        },
-        {
-          "e": 0.0556,
-          "n": 0.0542,
-          "alder_fra": 18,
-          "alder_til": 90,
-          "maks_belaning": 75,
-          "gyldig_fra": "2026-10-19"
         }
       ],
       "5000000|0.60": [
@@ -3697,6 +3697,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -3726,6 +3734,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -3791,22 +3807,6 @@
           "alder_til": 100,
           "maks_belaning": 85,
           "gyldig_fra": "2026-12-12"
-        },
-        {
-          "e": 0.056,
-          "n": 0.0546,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 65,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0564,
-          "n": 0.055,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 90,
-          "gyldig_fra": "2026-12-12"
         }
       ],
       "5000000|0.65": [
@@ -3817,6 +3817,14 @@
           "alder_til": 33,
           "maks_belaning": 90,
           "gyldig_fra": "2026-10-08"
+        },
+        {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
         },
         {
           "e": 0.0533,
@@ -3840,6 +3848,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -3953,22 +3969,6 @@
           "alder_til": 80,
           "maks_belaning": 75,
           "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0572,
-          "n": 0.0558,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 80,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0572,
-          "n": 0.0558,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 85,
-          "gyldig_fra": "2026-12-01"
         }
       ],
       "5000000|0.70": [
@@ -3994,6 +3994,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -4123,14 +4131,6 @@
           "alder_til": 100,
           "maks_belaning": 90,
           "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0577,
-          "n": 0.0562,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 85,
-          "gyldig_fra": "2026-12-15"
         }
       ],
       "5000000|0.75": [
@@ -4722,7 +4722,7 @@
           "alder_fra": 18,
           "alder_til": 80,
           "maks_belaning": 90,
-          "gyldig_fra": "2026-05-26"
+          "gyldig_fra": "2026-12-17"
         }
       ],
       "8000000|0.40": [
@@ -4823,6 +4823,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -4859,6 +4867,14 @@
           "n": 0.0525,
           "alder_fra": 18,
           "alder_til": 100,
+          "maks_belaning": 70,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-12-15"
         },
@@ -4869,22 +4885,6 @@
           "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-09-28"
-        },
-        {
-          "e": 0.0543,
-          "n": 0.053,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 50,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0545,
-          "n": 0.0532,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 75,
-          "gyldig_fra": "2026-12-15"
         }
       ],
       "8000000|0.50": [
@@ -4985,6 +4985,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -5021,6 +5029,14 @@
           "n": 0.0525,
           "alder_fra": 18,
           "alder_til": 100,
+          "maks_belaning": 70,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-12-15"
         },
@@ -5031,22 +5047,6 @@
           "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-09-28"
-        },
-        {
-          "e": 0.0543,
-          "n": 0.053,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 50,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0545,
-          "n": 0.0532,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 75,
-          "gyldig_fra": "2026-12-15"
         }
       ],
       "8000000|0.55": [
@@ -5123,6 +5123,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -5152,6 +5160,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -5193,22 +5209,6 @@
           "alder_til": 100,
           "maks_belaning": 60,
           "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0554,
-          "n": 0.054,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 80,
-          "gyldig_fra": "2026-12-12"
-        },
-        {
-          "e": 0.0556,
-          "n": 0.0542,
-          "alder_fra": 18,
-          "alder_til": 90,
-          "maks_belaning": 75,
-          "gyldig_fra": "2026-10-19"
         }
       ],
       "8000000|0.60": [
@@ -5261,6 +5261,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -5290,6 +5298,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -5355,22 +5371,6 @@
           "alder_til": 100,
           "maks_belaning": 85,
           "gyldig_fra": "2026-12-12"
-        },
-        {
-          "e": 0.056,
-          "n": 0.0546,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 65,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0564,
-          "n": 0.055,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 90,
-          "gyldig_fra": "2026-12-12"
         }
       ],
       "8000000|0.65": [
@@ -5381,6 +5381,14 @@
           "alder_til": 33,
           "maks_belaning": 90,
           "gyldig_fra": "2026-10-08"
+        },
+        {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
         },
         {
           "e": 0.0533,
@@ -5404,6 +5412,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -5517,22 +5533,6 @@
           "alder_til": 80,
           "maks_belaning": 75,
           "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0572,
-          "n": 0.0558,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 80,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0572,
-          "n": 0.0558,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 85,
-          "gyldig_fra": "2026-12-01"
         }
       ],
       "8000000|0.70": [
@@ -5558,6 +5558,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -5687,14 +5695,6 @@
           "alder_til": 100,
           "maks_belaning": 90,
           "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0577,
-          "n": 0.0562,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 85,
-          "gyldig_fra": "2026-12-15"
         }
       ],
       "8000000|0.75": [
@@ -6286,7 +6286,7 @@
           "alder_fra": 18,
           "alder_til": 80,
           "maks_belaning": 90,
-          "gyldig_fra": "2026-05-26"
+          "gyldig_fra": "2026-12-17"
         }
       ],
       "12000000|0.40": [
@@ -6387,6 +6387,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -6415,6 +6423,14 @@
           "n": 0.0525,
           "alder_fra": 18,
           "alder_til": 100,
+          "maks_belaning": 70,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-12-15"
         },
@@ -6432,22 +6448,6 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 50,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0545,
-          "n": 0.0532,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 75,
-          "gyldig_fra": "2026-12-15"
-        },
-        {
-          "e": 0.0546,
-          "n": 0.0533,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 55,
           "gyldig_fra": "2026-12-01"
         }
       ],
@@ -6549,6 +6549,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -6577,6 +6585,14 @@
           "n": 0.0525,
           "alder_fra": 18,
           "alder_til": 100,
+          "maks_belaning": 70,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
           "maks_belaning": 75,
           "gyldig_fra": "2026-12-15"
         },
@@ -6594,22 +6610,6 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 50,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0545,
-          "n": 0.0532,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 75,
-          "gyldig_fra": "2026-12-15"
-        },
-        {
-          "e": 0.0546,
-          "n": 0.0533,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 55,
           "gyldig_fra": "2026-12-01"
         }
       ],
@@ -6687,6 +6687,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -6708,6 +6716,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -6757,22 +6773,6 @@
           "alder_til": 100,
           "maks_belaning": 80,
           "gyldig_fra": "2026-12-12"
-        },
-        {
-          "e": 0.0559,
-          "n": 0.0545,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 85,
-          "gyldig_fra": "2026-12-12"
-        },
-        {
-          "e": 0.056,
-          "n": 0.0546,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 65,
-          "gyldig_fra": "2026-12-01"
         }
       ],
       "12000000|0.60": [
@@ -6825,6 +6825,14 @@
           "gyldig_fra": "2026-12-15"
         },
         {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
           "e": 0.0534,
           "n": 0.0521,
           "alder_fra": 18,
@@ -6846,6 +6854,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -6919,22 +6935,6 @@
           "alder_til": 100,
           "maks_belaning": 90,
           "gyldig_fra": "2026-12-12"
-        },
-        {
-          "e": 0.0564,
-          "n": 0.055,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 80,
-          "gyldig_fra": "2026-12-15"
-        },
-        {
-          "e": 0.0564,
-          "n": 0.055,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 70,
-          "gyldig_fra": "2026-12-01"
         }
       ],
       "12000000|0.65": [
@@ -6945,6 +6945,14 @@
           "alder_til": 33,
           "maks_belaning": 90,
           "gyldig_fra": "2026-10-08"
+        },
+        {
+          "e": 0.0533,
+          "n": 0.052,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 65,
+          "gyldig_fra": "2026-12-15"
         },
         {
           "e": 0.0533,
@@ -6968,6 +6976,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -7081,22 +7097,6 @@
           "alder_til": 100,
           "maks_belaning": 80,
           "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0572,
-          "n": 0.0558,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 85,
-          "gyldig_fra": "2026-12-01"
-        },
-        {
-          "e": 0.0572,
-          "n": 0.0558,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 90,
-          "gyldig_fra": "2026-12-01"
         }
       ],
       "12000000|0.70": [
@@ -7122,6 +7122,14 @@
           "alder_fra": 18,
           "alder_til": 100,
           "maks_belaning": 75,
+          "gyldig_fra": "2026-12-15"
+        },
+        {
+          "e": 0.0538,
+          "n": 0.0525,
+          "alder_fra": 18,
+          "alder_til": 100,
+          "maks_belaning": 70,
           "gyldig_fra": "2026-12-15"
         },
         {
@@ -7251,14 +7259,6 @@
           "alder_til": 100,
           "maks_belaning": 85,
           "gyldig_fra": "2026-12-15"
-        },
-        {
-          "e": 0.0591,
-          "n": 0.0574,
-          "alder_fra": 18,
-          "alder_til": 100,
-          "maks_belaning": 80,
-          "gyldig_fra": "2026-05-12"
         }
       ],
       "12000000|0.75": [
@@ -7728,7 +7728,7 @@
           "alder_fra": 18,
           "alder_til": 80,
           "maks_belaning": 90,
-          "gyldig_fra": "2026-05-26"
+          "gyldig_fra": "2026-12-17"
         }
       ],
       "12000000|0.90": [
@@ -7826,7 +7826,7 @@
           "alder_fra": 18,
           "alder_til": 80,
           "maks_belaning": 90,
-          "gyldig_fra": "2026-05-26"
+          "gyldig_fra": "2026-12-17"
         }
       ]
     }
